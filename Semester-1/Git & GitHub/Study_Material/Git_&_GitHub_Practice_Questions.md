@@ -1,6 +1,5 @@
 # Git and GitHub: 60 Practice Questions
-
-Subject Code: CSEAI0260104 · 5 marks each
+---
 
 ## Version control and command line
 
